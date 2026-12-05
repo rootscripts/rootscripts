@@ -1,5 +1,5 @@
 {
- "key": "cda198a6",
+ "key": "6937e767",
  "stars": 984,
  "contributions": 515,
  "repos": 11,
@@ -130,9 +130,13 @@
    {
     "c": 0,
     "day": 4,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 5,
+    "today": true
+   }
   ]
  ],
  "streak": {
