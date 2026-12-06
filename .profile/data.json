@@ -1,8 +1,8 @@
 {
- "key": "4fd27944",
- "stars": 986,
- "contributions": 521,
- "repos": 11,
+ "key": "f15042eb",
+ "stars": 987,
+ "contributions": 526,
+ "repos": 12,
  "followers": 86,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "HTML",
-   907259
+   921779
   ],
   [
    "Python",
@@ -103,7 +103,7 @@
   ],
   [
    {
-    "c": 1,
+    "c": 6,
     "day": 6,
     "today": true
    },
@@ -125,7 +125,7 @@
    "url": "https://github.com/rootscripts/riff",
    "text": "Riff is the best, free music player with YouTube Music & SoundCloud library and WebGL shader visuals. No backend or telemetry. No paid tiers.",
    "fork": false,
-   "stars": 982,
+   "stars": 983,
    "language": "JavaScript",
    "topics": [
     "audio",
@@ -153,7 +153,7 @@
    "url": "https://github.com/rootscripts/riff",
    "text": "Riff is the best, free music player with YouTube Music & SoundCloud library and WebGL shader visuals. No backend or telemetry. No paid tiers.",
    "fork": false,
-   "stars": 982,
+   "stars": 983,
    "language": "JavaScript",
    "topics": [
     "audio",
@@ -190,6 +190,15 @@
    "fork": false,
    "stars": 1,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "riffrecap",
+   "url": "https://github.com/rootscripts/riffrecap",
+   "text": "riffrecap",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
    "topics": []
   },
   {
