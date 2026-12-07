@@ -1,7 +1,7 @@
 {
- "key": "f15042eb",
+ "key": "17301a16",
  "stars": 987,
- "contributions": 526,
+ "contributions": 528,
  "repos": 12,
  "followers": 86,
  "languages": [
@@ -10,12 +10,12 @@
    3356146
   ],
   [
-   "CSS",
-   924736
+   "HTML",
+   928796
   ],
   [
-   "HTML",
-   921779
+   "CSS",
+   924736
   ],
   [
    "Python",
@@ -103,11 +103,15 @@
   ],
   [
    {
-    "c": 6,
+    "c": 8,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
