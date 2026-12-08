@@ -1,7 +1,7 @@
 {
- "key": "49ff4833",
+ "key": "f042da19",
  "stars": 988,
- "contributions": 528,
+ "contributions": 503,
  "repos": 12,
  "followers": 86,
  "languages": [
@@ -110,9 +110,13 @@
    {
     "c": 0,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -120,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 8
  },
  "pins": [
