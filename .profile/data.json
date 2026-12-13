@@ -1,25 +1,33 @@
 {
- "key": "33f4357c",
- "stars": 996,
- "contributions": 512,
- "repos": 12,
+ "key": "5e6c7b0b",
+ "stars": 1004,
+ "contributions": 515,
+ "repos": 13,
  "followers": 88,
  "languages": [
   [
    "JavaScript",
-   3606598
+   7634782
   ],
   [
    "CSS",
-   1015716
+   2332139
   ],
   [
    "HTML",
-   929920
+   1418644
   ],
   [
    "Python",
    66698
+  ],
+  [
+   "Java",
+   41486
+  ],
+  [
+   "Swift",
+   32451
   ],
   [
    "Nix",
@@ -27,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 1,
@@ -133,14 +104,27 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 5,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 8
  },
  "pins": [
@@ -149,7 +133,7 @@
    "url": "https://github.com/rootscripts/riff",
    "text": "Riff is the best, free music player with YouTube Music & SoundCloud library and WebGL shader visuals. No backend or telemetry. No paid tiers.",
    "fork": false,
-   "stars": 992,
+   "stars": 995,
    "language": "JavaScript",
    "topics": [
     "audio",
@@ -177,7 +161,7 @@
    "url": "https://github.com/rootscripts/riff",
    "text": "Riff is the best, free music player with YouTube Music & SoundCloud library and WebGL shader visuals. No backend or telemetry. No paid tiers.",
    "fork": false,
-   "stars": 992,
+   "stars": 995,
    "language": "JavaScript",
    "topics": [
     "audio",
@@ -188,6 +172,15 @@
     "player",
     "spotify"
    ]
+  },
+  {
+   "name": "riff-mobile",
+   "url": "https://github.com/rootscripts/riff-mobile",
+   "text": "Riff is the best, ad-free, subscription-free, and opensource music player. This repo is for phones",
+   "fork": false,
+   "stars": 5,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "hyprkey",
