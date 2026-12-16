@@ -1,6 +1,6 @@
 {
- "key": "d4c0648b",
- "stars": 1023,
+ "key": "522a162a",
+ "stars": 1022,
  "contributions": 515,
  "repos": 13,
  "followers": 88,
@@ -145,7 +145,7 @@
    "url": "https://github.com/rootscripts/riff",
    "text": "Riff is the best, free music player with YouTube Music & SoundCloud library and WebGL shader visuals. No backend or telemetry. No paid tiers.",
    "fork": false,
-   "stars": 1004,
+   "stars": 1003,
    "language": "JavaScript",
    "topics": [
     "audio",
@@ -173,7 +173,7 @@
    "url": "https://github.com/rootscripts/riff",
    "text": "Riff is the best, free music player with YouTube Music & SoundCloud library and WebGL shader visuals. No backend or telemetry. No paid tiers.",
    "fork": false,
-   "stars": 1004,
+   "stars": 1003,
    "language": "JavaScript",
    "topics": [
     "audio",
