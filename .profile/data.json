@@ -1,13 +1,13 @@
 {
- "key": "7f254a1e",
- "stars": 1024,
+ "key": "d4c0648b",
+ "stars": 1023,
  "contributions": 515,
  "repos": 13,
  "followers": 88,
  "languages": [
   [
    "JavaScript",
-   7751961
+   7800864
   ],
   [
    "CSS",
@@ -18,12 +18,12 @@
    1423771
   ],
   [
-   "Python",
-   66698
+   "Swift",
+   66826
   ],
   [
-   "Swift",
-   66309
+   "Python",
+   66698
   ],
   [
    "Java",
@@ -145,7 +145,7 @@
    "url": "https://github.com/rootscripts/riff",
    "text": "Riff is the best, free music player with YouTube Music & SoundCloud library and WebGL shader visuals. No backend or telemetry. No paid tiers.",
    "fork": false,
-   "stars": 1006,
+   "stars": 1004,
    "language": "JavaScript",
    "topics": [
     "audio",
@@ -173,7 +173,7 @@
    "url": "https://github.com/rootscripts/riff",
    "text": "Riff is the best, free music player with YouTube Music & SoundCloud library and WebGL shader visuals. No backend or telemetry. No paid tiers.",
    "fork": false,
-   "stars": 1006,
+   "stars": 1004,
    "language": "JavaScript",
    "topics": [
     "audio",
@@ -190,7 +190,7 @@
    "url": "https://github.com/rootscripts/riff-mobile",
    "text": "Riff is the best, ad-free, subscription-free, and opensource music player. This repo is for phones",
    "fork": false,
-   "stars": 14,
+   "stars": 15,
    "language": "JavaScript",
    "topics": []
   },
