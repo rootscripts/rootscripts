@@ -1,5 +1,5 @@
 {
- "key": "299b69f",
+ "key": "816173bd",
  "stars": 1028,
  "contributions": 515,
  "repos": 13,
@@ -7,15 +7,15 @@
  "languages": [
   [
    "JavaScript",
-   7899319
+   7998442
   ],
   [
    "CSS",
-   2441841
+   2500690
   ],
   [
    "HTML",
-   1425977
+   1428395
   ],
   [
    "Swift",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 1,
-    "day": 29,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 30,
-    "today": false
-   },
-   {
-    "c": 9,
-    "day": 1,
-    "today": false
-   },
-   {
-    "c": 12,
-    "day": 2,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 3,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 4,
-    "today": false
-   },
-   {
-    "c": 5,
-    "day": 5,
-    "today": false
-   }
-  ],
   [
    {
     "c": 8,
@@ -143,8 +106,21 @@
    {
     "c": 0,
     "day": 19,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
