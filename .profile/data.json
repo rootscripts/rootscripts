@@ -1,8 +1,8 @@
 {
- "key": "a9f19e25",
- "stars": 1036,
- "contributions": 515,
- "repos": 13,
+ "key": "ccd6827",
+ "stars": 1035,
+ "contributions": 518,
+ "repos": 14,
  "followers": 90,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "HTML",
-   1432391
+   1462624
   ],
   [
    "Swift",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 3,
     "day": 20,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 8
  },
  "pins": [
@@ -133,7 +133,7 @@
    "url": "https://github.com/rootscripts/riff",
    "text": "Riff is the best, free music player with YouTube Music & SoundCloud library and WebGL shader visuals. No backend or telemetry. No paid tiers.",
    "fork": false,
-   "stars": 1015,
+   "stars": 1014,
    "language": "JavaScript",
    "topics": [
     "audio",
@@ -161,7 +161,7 @@
    "url": "https://github.com/rootscripts/riff",
    "text": "Riff is the best, free music player with YouTube Music & SoundCloud library and WebGL shader visuals. No backend or telemetry. No paid tiers.",
    "fork": false,
-   "stars": 1015,
+   "stars": 1014,
    "language": "JavaScript",
    "topics": [
     "audio",
@@ -207,6 +207,15 @@
    "fork": false,
    "stars": 1,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "trash",
+   "url": "https://github.com/rootscripts/trash",
+   "text": "just asset trash with images and etc.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
    "topics": []
   },
   {
