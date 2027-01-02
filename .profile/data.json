@@ -1,9 +1,9 @@
 {
- "key": "2273e6c0",
+ "key": "791ce00",
  "stars": 1049,
  "contributions": 506,
  "repos": 14,
- "followers": 91,
+ "followers": 90,
  "languages": [
   [
    "JavaScript",
@@ -138,9 +138,13 @@
    {
     "c": 0,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
